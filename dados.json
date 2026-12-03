@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:07:48.607Z",
+  "updated": "2026-12-03T13:09:13.463Z",
   "empresas": {
     "05": true,
     "04": true,
@@ -14,7 +14,7 @@
       "status": "Concluído",
       "owner": "Josué",
       "due": "2026-11-17",
-      "note": "banco validando layout remessa envio",
+      "note": "Liberado para envio de remessas em produção",
       "envio": true,
       "retorno": false,
       "qtd": "01",
