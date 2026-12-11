@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:02:35.344Z",
+  "updated": "2026-12-11T16:01:56.000Z",
   "empresas": {
     "05": true,
     "04": true,
@@ -31,9 +31,9 @@
       "area": "Bancos",
       "title": "BANCO DO BRASIL",
       "status": "Aguardando terceiro",
-      "owner": "Josué",
+      "owner": "Bruna",
       "due": "",
-      "note": "Boleto validado/ PIX e Transferencia (Valindado 0 Prazo 03/12/2026)",
+      "note": "Enviado ao financeiro arquivos remessas PIX/BOLETO/TRANSFERENCIA para enviar ao banco para validação área teste. Ja foi validado pelo validador web do banco do Brasil",
       "envio": true,
       "retorno": false,
       "qtd": "01",
@@ -41,8 +41,8 @@
       "validDate": "",
       "dda": false,
       "ddaDate": "",
-      "holder": "banco",
-      "updatedAt": "2026-12-03"
+      "holder": "preserve",
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "santander",
@@ -51,34 +51,34 @@
       "status": "Em andamento",
       "owner": "Bruna",
       "due": "",
-      "note": "e-mail enviado com a solicitação do manual layout 240  posições / Retorno DDA 240  posições, aguardando retorno do banco",
-      "envio": false,
+      "note": "Layout desenvolvido - remessas geradas- Aguardando banco informar o caminho  para validar layouts",
+      "envio": true,
       "retorno": false,
-      "qtd": "",
+      "qtd": "01",
       "valid": false,
       "validDate": "",
       "dda": false,
       "ddaDate": "",
       "holder": "banco",
-      "updatedAt": "2026-11-12"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "itau",
       "area": "Bancos",
       "title": "BANCO ITAU",
       "status": "Em andamento",
-      "owner": "Bruna",
+      "owner": "Josué ",
       "due": "",
-      "note": "e-mail enviado com a solicitação do manual layout 240  posições / Retorno DDA 240  posições, aguardando retorno do banco",
+      "note": "Desenvolvendo Layout Remessa PIX/BOLETO/TRANFERENCIA",
       "envio": false,
       "retorno": false,
-      "qtd": "",
+      "qtd": "01",
       "valid": false,
       "validDate": "",
       "dda": false,
       "ddaDate": "",
-      "holder": "banco",
-      "updatedAt": "2026-11-12"
+      "holder": "jescipe",
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "caixa",
