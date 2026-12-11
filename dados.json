@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-03T13:09:13.463Z",
+  "updated": "2026-12-11T15:02:35.344Z",
   "empresas": {
     "05": true,
     "04": true,
     "02": true,
-    "01": true
+    "01": true,
+    "08": false
   },
   "items": [
     {
@@ -14,7 +15,7 @@
       "status": "Concluído",
       "owner": "Josué",
       "due": "2026-11-17",
-      "note": "Liberado para envio de remessas em produção",
+      "note": "Liberado para envio de remessas em produção - Aguardando reunião para definir  como irá ser alimentado o cadastro de fornecedor com dados bancários (banco/agencia/conta)",
       "envio": true,
       "retorno": false,
       "qtd": "01",
@@ -23,7 +24,7 @@
       "dda": true,
       "ddaDate": "2026-11-13",
       "holder": "preserve",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-11"
     },
     {
       "id": "bb",
